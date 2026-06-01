@@ -1,0 +1,11 @@
+def find_all_indices(lst, target):
+    indices = []
+
+    for i in range(len(lst)):
+        if lst[i] == target:
+            indices.append(i)
+
+    return indices
+
+numbers = [4, 2, 4, 7, 4, 9]
+print(find_all_indices(numbers, 4))
